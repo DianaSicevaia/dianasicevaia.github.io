@@ -50,6 +50,10 @@ export interface Translations {
       description: string;
       alts: { mainPage: string; createRoom: string; creatorsPage: string; playersPage: string };
     };
+    catSitter: {
+      description: string;
+      alts: { home: string; services: string; pricing: string; about: string };
+    };
   };
   carousel: { enlarge: string; lightbox: string; close: string; previous: string; next: string };
   contacts: {
@@ -191,6 +195,16 @@ export const TRANSLATIONS: Record<Language, Translations> = {
           createRoom: 'Creating a room for the game',
           creatorsPage: 'Creator page of the game',
           playersPage: 'Player page of the game',
+        },
+      },
+      catSitter: {
+        description:
+          'Website for a cat-sitting service in Chișinău: a price calculator with dates and extra services, live currency conversion, three languages and a request form that goes straight to email.',
+        alts: {
+          home: 'Home page with the main call to action',
+          services: 'Service cards and how it works',
+          pricing: 'Price calculator: calendar, base package and extra services',
+          about: 'About page: the team and its goal',
         },
       },
     },
@@ -337,6 +351,16 @@ export const TRANSLATIONS: Record<Language, Translations> = {
           createRoom: 'Створення кімнати для гри',
           creatorsPage: 'Сторінка створювача гри',
           playersPage: 'Сторінка гравця',
+        },
+      },
+      catSitter: {
+        description:
+          'Сайт сервісу догляду за котами в Кишиневі: калькулятор вартості з датами та додатковими послугами, конвертація валют за актуальним курсом, три мови та форма заявки, що приходить одразу на пошту.',
+        alts: {
+          home: 'Головна сторінка із закликом до дії',
+          services: 'Картки послуг і як це працює',
+          pricing: 'Калькулятор вартості: календар, базовий пакет і додаткові послуги',
+          about: 'Сторінка «Про нас»: команда та її мета',
         },
       },
     },
@@ -486,6 +510,16 @@ export const TRANSLATIONS: Record<Language, Translations> = {
           playersPage: 'Pagina jucătorului',
         },
       },
+      catSitter: {
+        description:
+          'Site pentru un serviciu de îngrijire a pisicilor în Chișinău: calculator de preț cu date și servicii suplimentare, conversie valutară la cursul actual, trei limbi și un formular de cerere care ajunge direct pe e-mail.',
+        alts: {
+          home: 'Pagina principală cu îndemnul la acțiune',
+          services: 'Cardurile serviciilor și cum funcționează',
+          pricing: 'Calculator de preț: calendar, pachet de bază și servicii suplimentare',
+          about: 'Pagina „Despre noi”: echipa și scopul ei',
+        },
+      },
     },
     carousel: {
       enlarge: 'Mărește fotografia',
@@ -631,6 +665,16 @@ export const TRANSLATIONS: Record<Language, Translations> = {
           createRoom: 'Создание комнаты для игры',
           creatorsPage: 'Страница создателя игры',
           playersPage: 'Страница игрока',
+        },
+      },
+      catSitter: {
+        description:
+          'Сайт сервиса кэтситтинга в Кишинёве: калькулятор стоимости с датами и дополнительными услугами, конвертация валют по актуальному курсу, три языка и форма заявки, которая приходит сразу на почту.',
+        alts: {
+          home: 'Главная страница с призывом к действию',
+          services: 'Карточки услуг и как это работает',
+          pricing: 'Калькулятор стоимости: календарь, базовый пакет и дополнительные услуги',
+          about: 'Страница «О нас»: команда и её цель',
         },
       },
     },
