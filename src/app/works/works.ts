@@ -13,7 +13,7 @@ export class Works {
   protected readonly i18n = inject(I18n);
 
   protected readonly works = computed(() => {
-    const { padelScore, movieHub, alienInTheRoom } = this.i18n.t().works;
+    const { padelScore, movieHub, alienInTheRoom, catSitter } = this.i18n.t().works;
     return [
       {
         title: 'Padel Score',
@@ -54,6 +54,18 @@ export class Works {
             src: 'works/alien-in-the-room/players-page.webp',
             alt: alienInTheRoom.alts.playersPage,
           },
+        ],
+      },
+      {
+        title: 'CatSputnik',
+        description: catSitter.description,
+        stack: ['React', 'TypeScript', 'Redux Toolkit', 'Tailwind CSS'],
+        demoUrl: 'https://cat-sitter.pages.dev/en',
+        images: [
+          { src: 'works/cat-sitter/home.webp', alt: catSitter.alts.home },
+          { src: 'works/cat-sitter/services.webp', alt: catSitter.alts.services },
+          { src: 'works/cat-sitter/pricing.webp', alt: catSitter.alts.pricing },
+          { src: 'works/cat-sitter/about.webp', alt: catSitter.alts.about },
         ],
       },
     ];
