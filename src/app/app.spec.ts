@@ -72,7 +72,7 @@ describe('App', () => {
       TRANSLATIONS.en.works.padelScore.description,
     );
     expect(compiled.querySelector('.work__stack li')?.textContent).toBe('Vue 3');
-    expect(compiled.querySelectorAll('.work').length).toBe(3);
+    expect(compiled.querySelectorAll('.work').length).toBe(4);
     expect(compiled.querySelectorAll('.work img').length).toBeGreaterThan(1);
   });
 
